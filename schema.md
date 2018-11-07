@@ -2,7 +2,7 @@ schema
 
 # Schema
 ## users
-column name	data type	details
+### column name	data type	details
 id	integer	not null, primary key
 username	string	indexed, unique
 email	string	indexed, unique
@@ -12,14 +12,14 @@ session_token	string	not null, indexed, unique
 created_at	datetime	not null
 updated_at	datetime	not null
 decks
-column name	data type	details
+### column name	data type	details
 id	integer	not null, primary key
 title	string	not null
 creator_id	integer	not null, indexed, foreign key
 created_at	datetime	not null
 updated_at	datetime	not null
 cards
-column name	data type	details
+### column name	data type	details
 id	integer	not null, primary key
 deck_id	integer	not null, indexed, foreign key
 front	text	not null
