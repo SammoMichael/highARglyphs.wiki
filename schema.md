@@ -1,7 +1,7 @@
 schema
 
-Schema
-users
+# Schema
+## users
 column name	data type	details
 id	integer	not null, primary key
 username	string	indexed, unique
