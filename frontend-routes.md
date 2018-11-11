@@ -1,7 +1,7 @@
 frontend routes
 
 * `Root`
-* `App`
+   * `App`
 * `NavBar`
 * (main component goes here)
 * `Footer`
