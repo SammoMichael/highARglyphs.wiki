@@ -1,1 +1,1 @@
-Welcome to the highARglyphs wiki!
+# Welcome to the highARglyphs wiki!
