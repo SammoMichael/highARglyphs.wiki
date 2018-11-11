@@ -1,14 +1,14 @@
 
 ## Users
 
-| column name   | data type     |details         |
-| ------------- |:-------------:| -------------: |
-| id            | right-aligned |                |
-| username      | centered      |                |
-| email         | are neat      |                |
-| id            | right-aligned |                |
-| username      | centered      |                |
-| email         | are neat      |                |
+| column name   | data type     |details                |
+| ------------- |:-------------:| --------------------: |
+| id            | right-aligned | not null, primary key |
+| username      | centered      |                       |
+| email         | are neat      |                       |
+| id            | right-aligned |                       |
+| username      | centered      |                       |
+| email         | are neat      |                       |
 
 
 | Tables        | Are           | Cool  |
