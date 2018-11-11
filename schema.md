@@ -1,15 +1,15 @@
 
 ## Users
 
-| column name     | data type     |details                |
-| -------------   |:-------------:| --------------------: |
-| id              | integer       | not null, primary key |
-| username        | string        |                       |
-| email           | string        |                       |
-| password_digest | string        |                       |
-| session_token   | string        |                       |
-|created_at       | datetime      |                       |
-| updated_at      | datetime      |                       |
+| column name     | data type     |details                    |
+| -------------   |:-------------:| ------------------------: |
+| id              | integer       | not null, primary key     |
+| username        | string        | not null, indexed         |
+| email           | string        | not null, indexed, unique |
+| password_digest | string        | not null                  |
+| session_token   | string        | not null, indexed, unique |
+|created_at       | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
