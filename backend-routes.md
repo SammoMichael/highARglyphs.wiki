@@ -12,8 +12,8 @@
 * `GET /api/decks` - return relevant decks (filtered by data/params)
 * `GET /api/decks/:id` - return a deck
 * `POST /api/decks` - create a deck
-* `PATCH /api/decks/:id - edit a deck
-* `DELETE /api/decks/:id - remove a deck
+* `PATCH /api/decks/:id` - edit a deck
+* `DELETE /api/decks/:id` - remove a deck
 ### cards
 * `GET /api/decks/:deck_id/cards` - returns relevant cards (filtered by data/params)
 * `GET /api/cards/:id` - return relevant card for a deck
