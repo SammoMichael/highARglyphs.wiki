@@ -13,6 +13,27 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
+## Decks
+
+| column name     | data type     |details                    |
+| -------------   |:-------------:| ------------------------: |
+| id              | integer       | not null, primary key     |
+| title           | string        | not null, indexed, foreign key         |
+| creator_id      | string        | not null, indexed, unique |
+| created_at      | string        | not null                  |
+| updated_at      | string        | not null, indexed, unique |
+
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
+
+
+
+
+
+
+
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
