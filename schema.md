@@ -7,9 +7,9 @@
 | username        | centered      |                       |
 | email           | are neat      |                       |
 | password_digest | right-aligned |                       |
-| username        | centered      |                       |
-| email           | are neat      |                       |
-
+| session_token   | centered      |                       |
+|created_at           | are neat      |                       |
+| updated_at          | are neat      |                       |
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
