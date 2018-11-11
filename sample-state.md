@@ -11,7 +11,6 @@
 ###         id: 1,
 ###         front: "question",
 ###         back: "answer",
-###         confidence: 5,
 ###         deck_id: 1
 ###       },
 ###       2: {
@@ -21,12 +20,6 @@
 ###         ...
 ###       }
 ###     },
-###     confs: {
-###       1: {
-###         id: 1,
-###         user_id: 1,
-###         card_id: 5,
-###         score: 2
 ###       }
 ###     }
 ###   },
