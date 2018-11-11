@@ -6,9 +6,10 @@
 | id            | right-aligned | $1600        |
 | username      | centered      |   $12        |
 | email         | are neat      |    $1        |
-|
-|
-|
+| id            | right-aligned | $1600        |
+| username      | centered      |   $12        |
+| email         | are neat      |    $1        |
+
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
