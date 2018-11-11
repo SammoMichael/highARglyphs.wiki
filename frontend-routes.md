@@ -1,28 +1,29 @@
 frontend routes
 
-Root
-App
-NavBar
-(main component goes here)
-Footer
+* `Root`
+* `App`
+* `NavBar`
+* (main component goes here)
+* Footer
+
 The following routes, defined in App, will render components between NavBar and Footer.
 
-/
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
+*/
+*Splash
+*/login
+*SessionForm
+*/signup
+*SessionForm
+*/feed
+*DeckIndex
+*CardIndex
 /users/:userId
 ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
+DeckIndex
+CardIndex
+/decks/new
 ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+/decks/:deckId
+DeckShow
+/decks/:deckId/edit
+DeckForm
