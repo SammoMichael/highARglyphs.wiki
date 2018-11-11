@@ -2,13 +2,13 @@
 ## Users
 
 | column name   | data type     |details         |
-| ------------- |:-------------:| -------------  |
-| id            | right-aligned | $1600          |
-| username      | centered      |   $12          |
-| email         | are neat      |    $1          |
-| id            | right-aligned | $1600          |
-| username      | centered      |   $12          |
-| email         | are neat      |    $1          |
+| ------------- |:-------------:| -------------: |
+| id            | right-aligned |                |
+| username      | centered      |                |
+| email         | are neat      |                |
+| id            | right-aligned |                |
+| username      | centered      |                |
+| email         | are neat      |                |
 
 
 | Tables        | Are           | Cool  |
