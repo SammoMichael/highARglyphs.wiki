@@ -11,19 +11,19 @@ The following routes, defined in App, will render components between NavBar and 
 * `/`
   * `Splash`
 * `/login`
-* `SessionForm`
+  * `SessionForm`
 * `/signup`
-* `SessionForm`
+  * `SessionForm`
 * `/feed`
-* `DeckIndex`
-* `CardIndex`
+  * `DeckIndex`
+    * `CardShow`
 * `/users/:userId`
-* `ProfileComponent`
-* `DeckIndex`
-* `CardIndex`
+  * `ProfileComponent`
+  * `DeckIndex`
+    * `CardShow`
 * `/decks/new`
-* `ChirpForm`
+  * `ChirpForm`
 * `/decks/:deckId`
-* `DeckShow`
+  * `DeckShow`
 * `/decks/:deckId/edit`
-* `DeckForm`
+  * `DeckForm`
