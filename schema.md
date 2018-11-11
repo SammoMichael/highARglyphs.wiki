@@ -3,13 +3,13 @@
 
 | column name     | data type     |details                |
 | -------------   |:-------------:| --------------------: |
-| id              | right-aligned | not null, primary key |
-| username        | centered      |                       |
-| email           | are neat      |                       |
-| password_digest | right-aligned |                       |
-| session_token   | centered      |                       |
-|created_at           | are neat      |                       |
-| updated_at          | are neat      |                       |
+| id              | integer       | not null, primary key |
+| username        | string        |                       |
+| email           | string        |                       |
+| password_digest | string        |                       |
+| session_token   | string        |                       |
+|created_at       | datetime      |                       |
+| updated_at      | datetime      |                       |
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
