@@ -1,4 +1,4 @@
-# Schema
+
 ## Users
 
 | Tables        | Are           | Cool  |
