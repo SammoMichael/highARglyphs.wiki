@@ -16,7 +16,7 @@
 * `DELETE /api/patients/:patient_id/cards` - deletes card for a specific patient
 ### recs
 * `GET /api/cards` - returns recs index
-* `GET /api/patients/:patient_id/recs` - returns card for a specific patient 
-* `POST /api/patients/:patient_id/recs` - add a card for a specific patient
-* `UPDATE /api/patients/:patient_id/recs` - updates card for a specific patient
-* `DELETE /api/patients/:patient_id/recs` - deletes card for a specific patient
+* `GET /api/patients/:patient_id/recs` - returns doctor recommendation for a specific patient 
+* `POST /api/patients/:patient_id/recs` - add a recommendation for a specific patient
+* `UPDATE /api/patients/:patient_id/recs` - updates recommendation for a specific patient
+* `DELETE /api/patients/:patient_id/recs` - deletes recommendation for a specific patient
